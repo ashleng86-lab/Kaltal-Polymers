@@ -1,0 +1,31 @@
+/* Mobile navigation and further responsive tweaks */
+@media (max-width:720px){
+  .container{width:95%}
+  .nav-toggle{display:block}
+  .site-nav{
+    position:fixed;
+    top:64px;
+    right:12px;
+    background:#fff;
+    border-radius:10px;
+    box-shadow:var(--shadow);
+    padding:12px;
+    flex-direction:column;
+    transform:translateY(-10px) scale(.98);
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .18s,transform .18s;
+  }
+  .site-nav.open{
+    opacity:1;
+    pointer-events:auto;
+    transform:translateY(0) scale(1);
+  }
+  .site-nav .nav-link{padding:10px 8px}
+  .hero{padding:64px 0}
+}
+
+/* Reduce motion for users who prefer */
+@media (prefers-reduced-motion: reduce){
+  *{transition:none!important}
+}
