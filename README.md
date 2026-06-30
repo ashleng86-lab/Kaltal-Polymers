@@ -17,6 +17,7 @@ Getting started
 
 2. Contact form:
    - The form uses the visitor's email client (mailto) to compose the enquiry to `Kaltalenterprises@gmail.com`. If you prefer a server-based form handler (Formspree, Netlify Forms), tell me and I will switch the form to POST to that service.
+<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/66487153-99ff-41cf-8e42-91aa99194f04" />
 
 3. Serve locally:
    - You can open `index.html` directly in a browser, or use a static server:
